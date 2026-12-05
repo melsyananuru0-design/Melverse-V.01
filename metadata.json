@@ -1,0 +1,6 @@
+{
+  "name": "PENILAIAN MELVERSE V.01",
+  "description": "Aplikasi digital pengolahan nilai hasil pembelajaran, kehadiran interaktif, notifikasi WhatsApp wali murid, dan Asesmen Akhir Semester Tahun Pelajaran 2026/2027 untuk SMP Negeri 1 Kota Sorong.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
